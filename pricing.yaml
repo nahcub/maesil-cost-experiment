@@ -1,0 +1,40 @@
+# 1M 토큰당 달러 (Standard). 출처를 확인한 날과 주소를 같이 적는다. 가격이 바뀌면 여기만 고친다.
+checked_on: 2026-11-28
+source: https://developers.openai.com/api/docs/pricing
+
+# 모델 이름은 앞부분이 맞으면 쓴다 (gpt-4.1-mini-2025-04-14 → gpt-4.1-mini). 긴 이름이 먼저 맞는다.
+models:
+  gpt-4.1-mini:            # 우리 방식. 이미지도 텍스트 토큰으로 잡힌다
+    text: 0.40
+    cached_text: 0.10
+    out_text: 1.60
+  gpt-realtime-2.1:        # Live (B)
+    text: 4.00
+    cached_text: 0.40
+    image: 5.00
+    cached_image: 0.50
+    audio: 32.00
+    cached_audio: 0.40
+    out_text: 24.00
+    out_audio: 64.00
+  gpt-realtime-2.1-mini:   # Live 절약형 (C)
+    text: 0.60
+    cached_text: 0.06
+    image: 0.80
+    cached_image: 0.08
+    audio: 10.00
+    cached_audio: 0.30
+    out_text: 2.40
+    out_audio: 20.00
+  gpt-realtime:            # 예전 이름. 비교용
+    text: 4.00
+    cached_text: 0.40
+    image: 5.00
+    cached_image: 0.50
+    audio: 32.00
+    cached_audio: 0.40
+    out_text: 16.00
+    out_audio: 64.00
+  gpt-4o-mini-tts:         # 안내 음성. 문구는 캐시하므로 실사 1회당 비용에는 넣지 않는다
+    text: 0.60
+    out_audio: 12.00

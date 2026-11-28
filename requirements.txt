@@ -1,0 +1,4 @@
+openai>=1.108
+websockets>=13
+pillow
+pyyaml
