@@ -1,5 +1,7 @@
 # 실사 1회 AI 비용 비교
 
+실험 코드: https://github.com/nahcub/maesil-cost-experiment
+
 ## 실행별 결과
 
 | 방식 | 호출 | 총액 | 구성 | 흉내 낸 시간 | 1분당 |
